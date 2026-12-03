@@ -1,0 +1,20 @@
+positive	This movie was excellent and the acting was wonderful.
+negative	This movie was boring and the acting was very poor.
+positive	The story was interesting and the music was beautiful.
+negative	The story was dull and the music was terrible.
+positive	I enjoyed the film because the actors performed brilliantly.
+negative	I disliked the film because the actors performed badly.
+positive	A fantastic movie with a great story and direction.
+negative	A disappointing movie with a weak story and direction.
+positive	The film was exciting, entertaining and enjoyable.
+negative	The film was slow, irritating and disappointing.
+positive	Wonderful performances made this a memorable movie.
+negative	Awful performances made this a forgettable movie.
+positive	The director created an amazing and inspiring film.
+negative	The director created a confusing and unpleasant film.
+positive	A lovely story with excellent characters.
+negative	A terrible story with uninteresting characters.
+positive	The comedy was funny and the movie was delightful.
+negative	The comedy was not funny and the movie was unpleasant.
+positive	The best film I have watched this year.
+negative	The worst film I have watched this year.
